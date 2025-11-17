@@ -1,0 +1,35 @@
+#1 Empty Tuple
+t1 = ()
+print("1. Empty Tuple:", t1)
+
+#2 Singleton Tuple
+t2 = (5,)
+print("2. Singleton Tuple:", t2)
+
+#3 Homogeneous Tuple
+t3 = (10, 20, 30, 40)
+print("3. Homogeneous Tuple:", t3)
+
+#4 Heterogeneous Tuple
+t4 = (10, "hello", 3.5, True)
+print("4. Heterogeneous Tuple:", t4)
+
+#5 Nested Tuple
+t5 = (1, 2, (3, 4, 5))
+print("5. Nested Tuple:", t5)
+
+#6 Tuple of Tuples
+t6 = ((1, 2), (3, 4), (5, 6))
+print("6. Tuple of Tuples:", t6)
+
+#7 Tuple with Mutable Elements (list inside tuple)
+t7 = (1, 2, [3, 4, 5])
+print("7. Tuple with Mutable Elements:", t7)
+
+#8 Tuple Packing
+t8 = 10, 20, 30
+print("8. Tuple Packing:", t8)
+
+#9 Tuple Unpacking
+a, b, c = (10, 20, 30)
+print("9. Tuple Unpacking:", a, b, c)
